@@ -1,0 +1,434 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="css/all.min.css">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://unpkg.com/aos@next/dist/aos.css" />
+    <!-- <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"> -->
+    <title>Skin-Land</title>
+</head>
+<body>
+  <header>
+       <nav>
+         <div class="logo">
+            <a href=""><img src="images/sa.jpeg" alt=""></a>
+        </div>
+        <div class="menu">
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="#Skin Type">Skin Types</a></li>
+                <li><a href="#Products">Products</a></li>
+                <li><a href="#ingredients">Ingredients</a></li>
+            </ul>
+            </div>
+            <div class="cart-icon" id="cart-btn">
+                <i class="fas fa-shopping-cart"></i>
+                <span class="cart-count" id="cart-count">0</span>
+            </div>
+
+            <div id="cartModal" class="modal">
+               <div class="modal-content">
+               <span class="close-button">&times;</span>
+               <h2 class="modal-title">Shopping cart</h2>
+               <div id="cartItemsList"></div>
+               <hr class="modal-divider">
+               <div class="cart-total-section">
+               <h3>Total: <span id="modalTotalPrice">$0</span></h3>
+           </div>   
+           <button class="checkout-btn">Complete the purchase process</button>
+        </div>
+        </div>
+       </nav>
+  </header>
+  <main>
+    <section>
+        <div class="container">
+        <div class="section1">
+           <div class="natural">
+             <span>100% Natural · Dermatologist Tested</span>
+             <h1>Every Skin Type <em>Deserves Its Own</em></h1>
+             <h2>Ritual</h2>
+             <p>Skinland builds science-backed skincare routines tailored to your unique skin type — because what works for one doesn't work for all.</p>
+             <div class="a">
+             <a href="#Skin Type" class=" a1">Find Your Skin Type</a>
+             <a href="#Products" class=" a2">Shop Products</a>
+             </div>
+           </div>
+            <img src="images/s1.jpeg" alt="">
+        </div>
+        </div>
+    </section>
+
+    <section class="sections2" id="Skin Type">
+        <div class="container">
+            <div class="section2" >
+              <div class="natural2" data-aos="fade-up">
+                <span>Know Your Skin</span>
+              <h2>Understanding Your <em>Skin Type</em></h2>
+              <p>Each skin type has unique needs. Discover yours and find the perfect products tailored just for you.</p>
+              </div>
+               <div class="btn">
+                <button class="btn1 btn2" onclick="openTab(event,'normal')">Normal Skin</button>
+                <button class="btn1" onclick="openTab(event,'dry')">Dry Skin</button>
+                <button class="btn1" onclick="openTab(event,'oily')">Oily Skin</button>
+               </div>
+            </div>
+            <div id="normal" class="normal btn2">
+                <div class="img">
+                    <img src="images/normal.jpeg" alt="" data-aos="fade-left">
+                </div>
+                <div class="normalskin" data-aos="fade-right">
+                    <span class="span">Normal skin</span>
+                    <h3>Balanced & Radiant</h3>
+                    <p>Normal skin is the most balanced type — neither too oily nor too dry. Pores are barely visible, the complexion is clear, and there's a natural healthy glow. It's not high-maintenance, but it still needs consistent care to stay that way.</p>
+                    <div class="spot">
+                        <span>How to spot it</span>
+                        <p>Minimal pores, smooth texture, no oily shine or dry patches, rare breakouts, comfortable feel throughout the day.</p>
+                    </div>
+                    <div class="spot">
+                        <span>Your goal</span>
+                        <p>Maintain balance, protect from environmental damage, and preserve your skin's natural glow with lightweight hydration.</p>
+                    </div>
+                    <div class="Normal">
+                        <span class="span1">Recommended for Normal Skin</span>
+                        <div class="glow">
+                            <img src="images/ماء.jpeg" alt="">
+                            <div class="glow1">
+                                <span class="span2">Daily Glow Moisturizer</span>
+                                <p>Lightweight cream with hyaluronic acid + vitamin C</p>
+                            </div>
+                        </div>
+
+                          <div class="glow">
+                            <img src="images/الابيض.jpeg" alt="">
+                            <div class="glow1">
+                                <span class="span2">Radiance Serum</span>
+                                <p>Brightening niacinamide + rose hip oil blend</p>
+                            </div>
+                        </div>
+
+                          <div class="glow">
+                            <img src="images/s8.jpeg" alt="">
+                            <div class="glow1">
+                                <span class="span2">Sheer Sunscreen SPF 50</span>
+                                <p>Invisible finish, broad spectrum daily protection</p>
+                            </div>
+                        </div>
+                        </div>
+                </div>
+                </div>
+                  <div id="dry" class="normal">
+                <div class="img">
+                    <img src="images/dry.jpeg" alt="" data-aos="fade-left">
+                </div>
+                <div class="normalskin" data-aos="fade-right">
+                    <span class="span">Dry skin</span>
+                    <h3>Thirsty & Sensitive</h3>
+                    <p>Dry skin lacks the natural oils needed to retain moisture, often feeling tight, rough, or flaky — especially after washing. It tends to show fine lines earlier and can feel uncomfortable in cold or dry environments.</p>
+                    <div class="spot">
+                        <span>How to spot it</span>
+                        <p>Tight feeling after cleansing, visible flaking, dullness, rough texture, prone to sensitivity and early fine lines.</p>
+                    </div>
+                    <div class="spot">
+                        <span>Your goal</span>
+                        <p>Restore and lock in moisture, strengthen the skin barrier, and use rich, nourishing ingredients like ceramides and shea butter.</p>
+                    </div>
+                    <div class="Normal">
+                        <span class="span1">Recommended for Dry Skin</span>
+                        <div class="glow">
+                            <img src="images/زبدة.jpeg" alt="">
+                            <div class="glow1">
+                                <span class="span2">Rich Barrier Cream</span>
+                                <p>Deep moisture with ceramides, shea butter & squalane</p>
+                            </div>
+                        </div>
+
+                          <div class="glow">
+                            <img src="images/شوفان.jpeg" alt="">
+                            <div class="glow1">
+                                <span class="span2">Overnight Repair Mask</span>
+                                <p>Intense overnight treatment with oat extract & honey</p>
+                            </div>
+                        </div>
+
+                          <div class="glow">
+                            <img src="images/ماء.jpeg" alt="">
+                            <div class="glow1">
+                                <span class="span2">Hydra-Boost Serum</span>
+                                <p>Triple-weight hyaluronic acid for deep hydration</p>
+                            </div>
+                        </div>
+                        </div>
+                </div>
+                </div>
+
+                 <div id="oily" class="normal">
+                <div class="img">
+                    <img src="images/oily.jpeg" alt="" data-aos="fade-left">
+                </div>
+                <div class=" normalskin" data-aos="fade-right">
+                    <span class="span">Oily skin</span>
+                    <h3>Active & Prone to Shine</h3>
+                    <p>Oily skin produces excess sebum, especially in the T-zone. While this can lead to enlarged pores and breakouts, the good news is oily skin tends to age more slowly and has a natural protective barrier.</p>
+                    <div class="spot">
+                        <span>How to spot it</span>
+                        <p>Shiny forehead, nose & chin by midday, enlarged pores, prone to blackheads and breakouts, makeup doesn't stay put.</p>
+                    </div>
+                    <div class="spot">
+                        <span>Your goal</span>
+                        <p>Control sebum without stripping — over-drying triggers more oil. Use oil-free, non-comedogenic products with salicylic acid and niacinamide.</p>
+                    </div>
+                    <div class="Normal">
+                        <span class="span1">Recommended for Oily Skin</span>
+                        <div class="glow">
+                            <img src="images/شاي اخضر.jpeg" alt="">
+                            <div class="glow1">
+                                <span class="span2">Mattifying Gel Moisturizer</span>
+                                <p>Oil-free, pore-minimizing with green tea & niacinamide</p>
+                            </div>
+                        </div>
+
+                          <div class="glow">
+                            <img src="images/حمض.jpeg" alt="">
+                            <div class="glow1">
+                                <span class="span2">BHA Clarifying Serum</span>
+                                <p>2% salicylic acid to unclog pores and reduce shine</p>
+                            </div>
+                        </div>
+
+                          <div class="glow">
+                            <img src="images/غسول.jpeg" alt="">
+                            <div class="glow1">
+                                <span class="span2">Kaolin Clay Cleanser</span>
+                                <p>Purifying wash that removes excess oil without drying</p>
+                            </div>
+                        </div>
+                        </div>
+                </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section>
+        <div class="images">
+            <img src="images/sa1.jpeg" alt="">
+            <div class="smile">
+                <p data-aos="fade-up">" Skin first. Makeup second. Smile always."</p>
+            </div>
+        </div>
+    </section>
+    <section class="sections3" id="Products" data-aos="fade-up">
+           <div class="container">
+            <span>Our Collection</span>
+            <h2>Bestselling <em>Skin land Picks</em></h2>
+            <p class="p">Loved by thousands of customers across all skin types — formulated clean, tested by dermatologists.</p>
+            <div class="products">
+                <div class="product1" data-id="1" data-name="Sensibio H2o" data-price="43">
+                    <div class="imags">
+                        <img src="images/s2.jpeg" alt="" data-aos="fade-left">
+                    </div>
+                    <div class="product2">
+                        <span>Sensibio H<sub>2</sub>o</span>
+                    <p>It cleanses and removes makeup, impurities, and dirt from the skin without the need to rinse with water. It also helps to soothe and calm the skin.</p>
+                    </div>
+                    <div class="product3">
+                        <span>$43</span>
+                        <button class="add-to-cart">+</button>
+                    </div>
+                </div>
+
+                <div class="product1" data-id="2" data-name="Lip Sleeping Mask" data-price="30">
+                    <img src="images/s3.jpeg" alt="" data-aos="fade-left">
+                    <div class="product2">
+                        <span>Lip Sleeping Mask</span>
+                    <p>It works as a lip balm or overnight mask applied before bed to deeply moisturize the lips, removing dead and dry skin cells overnight, so that the lips look soft and plump in the morning.</p>
+                    </div>
+                    <div class="product3">
+                        <span>$30</span>
+                        <button class="add-to-cart">+</button>
+                    </div>
+                </div>
+
+                <div class="product1" data-id="3" data-name="Hyalu B5 Serum" data-price="53">
+                    <img src="images/s4.jpeg" alt="" data-aos="fade-right">
+                    <div class="product2">
+                        <span>Hyalu B5 Serum</span>
+                    <p>It works to deeply moisturize and replenish the skin to reduce the appearance of fine lines and wrinkles, as well as repair and renew the damaged skin barrier.</p>
+                    </div>
+                    <div class="product3">
+                        <span>$53</span>
+                        <button class="add-to-cart">+</button>
+                    </div>
+                </div>
+
+                <div class="product1" data-id="4" data-name="Dark Spot Correcting" data-price="40">
+                    <img src="images/s5.jpeg" alt="" data-aos="fade-right">
+                    <div class="product2">
+                        <span>Dark Spot Correcting</span>
+                    <p>It works to lighten the skin, treat dark spots, acne scars (hyperpigmentation), even out skin tone, in addition to moisturizing it and giving it a healthy glow.</p>
+                    </div>
+                    <div class="product3">
+                        <span>$40</span>
+                        <button class="add-to-cart">+</button>
+                    </div>
+                </div>
+
+                <div class="product1" data-id="5" data-name="Omega Water Creme" data-price="55">
+                    <img src="images/s6.jpeg" alt="" data-aos="fade-left">
+                    <div class="product2">
+                        <span>Omega Water Creme</span>
+                    <p>Deeply moisturizes and nourishes the skin, and supports its natural protective barrier without leaving any greasy trace or clog the pores.</p>
+                    </div>
+                    <div class="product3">
+                        <span>$55</span>
+                        <button class="add-to-cart">+</button>
+                    </div>
+                </div>
+
+                <div class="product1" data-id="6" data-name="Niacinamide 10% + Zinc 1%" data-price="60">
+                    <img src="images/s7.jpeg" alt="" data-aos="fade-left">
+                    <div class="product2">
+                        <span>Niacinamide 10% + Zinc 1%</span>
+                    <p>It regulates the secretion of excess fat in the face, reduces the appearance of large pores, and fights impurities and blemishes, in addition to unifying the skin tone and strengthening its barrier.</p>
+                    </div>
+                    <div class="product3">
+                        <span>$60</span>
+                        <button class="add-to-cart">+</button>
+                    </div>
+                </div>
+
+                <div class="product1" data-id="7" data-name="Sun Active Defense" data-price="45">
+                    <img src="images/s8.jpeg" alt="" data-aos="fade-right">
+                    <div class="product2">
+                        <span>Sun Active Defense</span>
+                    <p>It features a lightweight, water-based formula  that hydrates the skin without leaving a white cast, and provides a dry, matte, shine-resistant finish. It is also water and sweat resistant.</p>
+                    </div>
+                    <div class="product3">
+                        <span>$45</span>
+                        <button class="add-to-cart">+</button>
+                    </div>
+                </div>
+
+                <div class="product1" data-id="8" data-name="Hydrating Facial Cleanser" data-price="50">
+                    <img src="images/s9.jpeg" alt="" data-aos="fade-right">
+                    <div class="product2">
+                        <span>Hydrating Facial Cleanser</span>
+                    <p>It works to cleanse the skin and gently remove impurities, light oils, and makeup without drying it out or stripping it of its natural moisture.</p>
+                    </div>
+                    <div class="product3">
+                        <span>$50</span>
+                        <button class="add-to-cart">+</button>
+                    </div>
+                </div>
+            </div>
+           </div>
+    </section>
+    <section class="sections4" id="ingredients" >
+       <div class="container">
+        <div class="natural3" data-aos="fade-up">
+            <span>What's Inside</span>
+            <h2>Powered by <em>Nature & Science</em></h2>
+            <div class="product4">
+                <div class="product5" data-aos="fade-left">
+                    <div class="imgs1">
+                        <img src="images/الورد.jpeg" alt="">
+                    </div>
+                    <div class="product6">
+                        <span>Rose Hip Oil</span>
+                        <p>Packed with vitamins A and C, it brightens, smooths fine lines, and boosts collagen — nature's anti-aging powerhouse.</p>
+                    </div>
+                </div>
+
+                <div class="product5" data-aos="fade-up">
+                   <div class="imgs1">
+                     <img src="images/ماء.jpeg" alt="">
+                   </div>
+                    <div class="product6">
+                        <span>Hyaluronic Acid</span>
+                        <p>Holds 1,000x its weight in water. Plumps skin instantly and keeps it hydrated throughout the day without greasiness.</p>
+                    </div>
+                </div>
+
+                <div class="product5" data-aos="fade-up">
+                    <div class="imgs1">
+                        <img src="images/الابيض.jpeg" alt="">
+                    </div>
+                    <div class="product6">
+                        <span>Niacinamide</span>
+                        <p>The multi-tasker: minimizes pores, fades dark spots, controls oil, and strengthens the skin barrier — all in one ingredient.</p>
+                    </div>
+                </div>
+
+                <div class="product5" data-aos="fade-right">
+                   <div class="imgs1">
+                     <img src="images/عسل.jpeg" alt="">
+                   </div>
+                    <div class="product6">
+                        <span>Manuka Honey</span>
+                        <p>A natural antibacterial that soothes inflammation, speeds up healing, and deeply moisturizes even the most sensitive skin.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+       </div>
+    </section>
+    <section class="sections5">
+        <div class="container">
+            <div class="natural4" data-aos="fade-up">
+                <h2>Start Your Skinland Journey Today</h2>
+                <p>Join us. Subscribe and get 15% off your first order</p>
+                <div class="form">
+                    <form action="" method="get">
+                    <input type="email" name="email" placeholder="Your email address..." class="input">
+                    <button class="btn7">Get My Discount</button>
+                </form>
+                </div>
+            </div>
+        </div>
+    </section>
+  </main>
+
+  <section class="sections6">
+      <footer> 
+    <div class="container">
+        <div class="footer1">
+            <p>&copy; 2026 Skinland · All Rights Reserved</p>
+            <div class="icon">
+                  <ul>
+                        <li><a href=""><i class="fa-brands fa-whatsapp"></i></a></li>
+                        <li><a href=""><i class="fa-brands fa-twitter"></i></a></li>
+                        <li><a href=""><i class="fa-brands fa-instagram"></i></a></li>
+                        <li><a href=""><i class="fa-brands fa-facebook-f"></i></a></li>
+                    </ul>
+            </div>
+        </div>
+    </div>
+  </footer>
+  </section>
+
+
+
+
+
+
+
+
+
+
+
+
+
+     <!-- <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script> -->
+      <script src="https://unpkg.com/aos@next/dist/aos.js"></script>
+
+       <script>
+        AOS.init({
+            once: true
+        });
+       </script>
+    <script src="js/script.js"></script>
+      
+</body>
+</html>
