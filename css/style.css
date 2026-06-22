@@ -787,7 +787,7 @@ form {
         width: 90%;
     }
     .btn .btn1 {
-        margin: 0 10px;
+        margin: 0 5px;
     }
     .normal.btn2 {
     display: block;
@@ -813,6 +813,7 @@ form {
    }
    .images .smile {
     top: 90%;
+    font-size: 9px;
    }
    .sections3 .p {
     width: 90%;
@@ -820,22 +821,22 @@ form {
    .products {
     display: grid;
     grid-template-areas:
-     "a1 a2"
-     " a3 a4"
-     "a5 a6"
-     " a7 a8";
-     grid-template-columns: repeat(2fr);
-     grid-template-rows: repeat(4fr);
+     "a1 ""a2"
+     " a3"" a4"
+     "a5"" a6"
+     " a7"" a8";
+     grid-template-columns: repeat(1fr);
+     grid-template-rows: repeat(8fr);
      gap: 30px;
      margin: 100px 0;
 }
 .product4 {
      display: grid;
     grid-template-areas:
-     "a1 a2 "
-     "a3 a4";
-     grid-template-columns: repeat(2fr);
-     grid-template-rows: repeat(2fr);
+     "a1"" a2 "
+     "a3"" a4";
+     grid-template-columns: repeat(1fr);
+     grid-template-rows: repeat(8fr);
      gap: 30px;
      overflow: hidden;
 }
@@ -843,7 +844,12 @@ form {
     font-size: 30px;
 }
 .natural4 p {
-    font-size: 12px;
+    font-size: 10px;
+}
+.natural4 .input {
+   padding:15px 20px;
+   padding-right: 200px;
+    outline: 0;
 }
 .footer1 {
     display: block;
